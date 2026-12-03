@@ -1,7 +1,5 @@
-<div id="root">
-  <div class="grid">
-    <div class="col-3 sidebar">Side bar left</div>
-    <div class="col-6 main-content">Main content</div>
-    <div class="col-3 sidebar">Side bar right</div>
-  </div>
-</div>
+<mat-grid-list cols="12" rowHeight="100vh">
+  <mat-grid-tile colspan="3" class="sidebar"><app-sidebar-left/></mat-grid-tile>
+  <mat-grid-tile colspan="6" class="main-content"><app-main-content/></mat-grid-tile>
+  <mat-grid-tile colspan="3" class="sidebar"><app-sidebar-right/></mat-grid-tile>
+</mat-grid-list>
