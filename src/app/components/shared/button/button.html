@@ -1,1 +1,9 @@
-<p>button works!</p>
+
+<button [matButton]= type()  (click)="buttonClicked($event)">
+  @if (isProcessing() || icon()) {
+    <mat-icon>
+      {{ icon() || 'stop' }}
+    </mat-icon>
+  }
+  {{text()}}
+</button>
