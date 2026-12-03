@@ -1,1 +1,12 @@
-<p>sidebar-left works!</p>
+<div class="sidebar-wrapper">
+  <div class="sidebar-title">
+    <app-button [text]="'New Chat'" [iconName]="'add'" [type]="'outlined'" />
+  </div>
+  <div class="sidebar-content">
+    <mat-selection-list role="list">
+      @for (topic of recentChats(); track topic.id) {
+        <mat-list-item role="listitem">{{ topic.title }}</mat-list-item>
+      }
+    </mat-selection-list>
+  </div>
+</div>
