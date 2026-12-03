@@ -1,6 +1,10 @@
 # AiChatBox
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.43.
+This is an AI Chat box basic project using Angular@20
+
+## Figma prototype
+
+https://www.figma.com/proto/oM9Hiz1C5i93Ymc1u6xNDB/AI-Assistant-prototype?node-id=2-2&starting-point-node-id=2%3A2&t=KTvapbmOdD8WQTL1-1
 
 ## Development server
 
@@ -57,3 +61,4 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# ai-chat-boot
