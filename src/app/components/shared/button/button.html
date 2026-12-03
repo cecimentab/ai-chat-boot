@@ -1,8 +1,8 @@
 
 <button [matButton]= type()  (click)="buttonClicked($event)">
-  @if (isProcessing() || icon()) {
+  @if (isProcessing() || iconName()) {
     <mat-icon>
-      {{ icon() || 'stop' }}
+      {{ iconName() || 'stop' }}
     </mat-icon>
   }
   {{text()}}

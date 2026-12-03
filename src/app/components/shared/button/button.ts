@@ -11,7 +11,7 @@ export class Button {
   type = model<'outlined' | 'filled'>('filled');
   text = model<string>('Basic');
   isProcessing = model(false);
-  icon = model<string | null>(null);
+  iconName = model<string | null>(null);
 
   @Output() handleClick = new EventEmitter<void>();
 
