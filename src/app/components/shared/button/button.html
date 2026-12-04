@@ -1,5 +1,5 @@
 
-<button [matButton]= type()  (click)="buttonClicked($event)">
+<button [matButton]= type()  (click)="this.handleClick.emit()">
   @if (isProcessing() || iconName()) {
     <mat-icon>
       {{ iconName() || 'stop' }}

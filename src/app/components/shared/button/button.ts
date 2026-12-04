@@ -9,7 +9,7 @@ import { MatIconModule } from '@angular/material/icon';
 })
 export class Button {
   type = model<'outlined' | 'filled'>('filled');
-  text = model<string>('Basic');
+  text = model<string>('Send');
   isProcessing = model(false);
   iconName = model<string | null>(null);
 
@@ -17,6 +17,5 @@ export class Button {
 
   buttonClicked(event: Event) {
     this.handleClick.emit();
-    this.type.set('outlined');
   }
 }

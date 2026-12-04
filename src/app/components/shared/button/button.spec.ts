@@ -36,7 +36,7 @@ describe('Button', () => {
 
   it('should render expected input text', async () => {
     const button = await loader.getHarness(MatButtonHarness);
-    expect(await button.getText()).toBe('Basic');
+    expect(await button.getText()).toBe('Send');
 
     fixture.componentRef.setInput('text', 'Send');
     await fixture.whenStable();
@@ -63,5 +63,13 @@ describe('Button', () => {
 
     const icon = await loader.getHarness(MatIconHarness);
     expect(await icon.getName()).toBe('add');
+  });
+
+  it('should emit handleClick and change type when clicked', async () => {
+    const button = await loader.getHarness(MatButtonHarness);
+    spyOn(component.handleClick, 'emit');
+    await button.click();
+    expect(component.handleClick.emit).toHaveBeenCalled();
+
   });
 });

@@ -12,9 +12,9 @@
   <form class="content-footer" (ngSubmit)="handleSendClicked()">
     <input type="text" [(ngModel)]="messageText" name="message" />
     <app-button
-      [(text)]="buttonText"
-      [(isProcessing)]="isProcessing"
-      (handleClick)="handleSendClicked()"
+      [text]="buttonText()"
+      [type]="buttonType()"
+      [isProcessing]="isProcessing()"
     />
   </form>
 </div>
