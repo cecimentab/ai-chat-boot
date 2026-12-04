@@ -1,8 +1,8 @@
 <div class="sidebar-wrapper">
-  <div class="sidebar-title">
+  <div class="sidebar-header">
     <app-button [text]="'New Chat'" [iconName]="'add'" [type]="'outlined'" />
   </div>
-  <div class="sidebar-content">
+  <div class="sidebar-body">
     <mat-selection-list role="list">
       @for (topic of recentChats(); track topic.id) {
         <mat-list-item role="listitem">{{ topic.title }}</mat-list-item>

@@ -35,6 +35,14 @@ body {
   // Reset the user agent margin.
   margin: 0;
 }
+
+:root {
+  @include mat.card-overrides((
+    filled-container-color: colors.$surface,
+  ));
+}
+
+
 /* **** Grid ****** */
 .parent {
   display: grid;
@@ -63,12 +71,12 @@ body {
   display: flex;
   flex-direction: column;
 }
-.sidebar-title {
+.sidebar-header {
   justify-content: center;
   flex: 1;
-  padding: 1rem;
+  padding: 25px;
 }
-.sidebar-content {
+.sidebar-body {
   background-color: colors.$sidebar;
   flex: 1;
   overflow-y: auto;
@@ -96,7 +104,9 @@ body {
 .width-30 {
   width: 30%;
 }
-.background-surface {
-  background-color: colors.$surface;
+
+/* ** Colors ** */
+.background-white {
+  background-color: rebeccapurple;
 }
 
