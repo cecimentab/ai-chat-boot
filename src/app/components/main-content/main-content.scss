@@ -1,0 +1,43 @@
+@use '../../../colors' as colors;
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.content-header {
+  margin: 1rem;
+}
+.content-body{
+  flex: 1;
+  padding: 5rem;
+  text-align: center;
+}
+
+.content-body p{
+  color: colors.$text-muted
+}
+
+.content-footer {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid colors.$border-input;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: auto 1rem 1rem 1rem;
+  padding: 10px;
+}
+
+input[type='text'] {
+  color: colors.$text-main;
+  font-size: 1rem;
+  padding: 10px;
+  border: none;
+  width: 90%;
+  display: block;
+}
+input[type='text']:focus {
+  outline: none;
+}

@@ -76,5 +76,27 @@ body {
 
 .main-content {
   background-color: colors.$surface;
-  padding: 1rem;
 }
+
+
+/* **** Generic classes ****** */
+
+.width-100 {
+  width: 100%;
+}
+
+.width-70 {
+  width: 70%;
+}
+
+.width-50 {
+  width: 50%;
+}
+
+.width-30 {
+  width: 30%;
+}
+.background-surface {
+  background-color: colors.$surface;
+}
+

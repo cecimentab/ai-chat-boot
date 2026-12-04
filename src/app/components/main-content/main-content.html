@@ -1,1 +1,20 @@
-<app-button [(text)]="buttonText" [(isProcessing)]="isProcessing" (handleClick)="handleSendClicked()"/>
+<div class="content-wrapper">
+  <div class="content-header">
+    <h4>Chat</h4>
+  </div>
+  <div class="content-body">
+    <h1>How can I help today?</h1>
+    <p class="description">
+      Ask about policies, claims and procedures. Every answer links to the documents it used, so you
+      can check it.
+    </p>
+  </div>
+  <form class="content-footer" (ngSubmit)="handleSendClicked()">
+    <input type="text" [(ngModel)]="messageText" name="message" />
+    <app-button
+      [(text)]="buttonText"
+      [(isProcessing)]="isProcessing"
+      (handleClick)="handleSendClicked()"
+    />
+  </form>
+</div>
